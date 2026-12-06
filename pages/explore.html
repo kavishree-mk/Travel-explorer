@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Destinations | Travel Explorer</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="../index.html" class="logo">Travel Explorer</a>
+
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="explore.html" class="active">Explore</a></li>
+                <li><a href="favourites.html">Favourites</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Explore Section -->
+    <main class="explore-page">
+
+        <section class="explore-heading">
+            <h1>Explore the World</h1>
+            <p>Discover beautiful countries and famous tourist attractions.</p>
+        </section>
+
+        <!-- Search and Filter -->
+        <section class="search-section">
+            <input
+                type="text"
+                id="countrySearch"
+                placeholder="Search for a country..."
+                aria-label="Search countries"
+            >
+
+            <select id="regionFilter" aria-label="Filter countries by region">
+                <option value="all">All Regions</option>
+                <option value="Asia">Asia</option>
+                <option value="Europe">Europe</option>
+                <option value="Africa">Africa</option>
+                <option value="Americas">Americas</option>
+                <option value="Oceania">Oceania</option>
+            </select>
+        </section>
+
+        <!-- Loading Message -->
+        <p id="loadingMessage">Loading destinations...</p>
+
+        <!-- Error Message -->
+        <p id="errorMessage" class="error-message"></p>
+
+        <!-- Country Cards -->
+        <section id="countryContainer" class="country-grid">
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Travel Explorer. All rights reserved.</p>
+    </footer>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,460 @@
+
+/* ==============================
+   WINTER BLUE - TRAVEL EXPLORER
+================================ */
+
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #24364B;
+    background-color: #F0EFF5;
+    line-height: 1.6;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #0B1F38;
+    border-bottom: 3px solid #5890C2;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #9FC3EB;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.logo:hover {
+    color: #FFFFFF;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #9FC3EB;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 8%;
+    color: #FFFFFF;
+    background-color: #0B1F38;
+    border-bottom: 3px solid #5890C2;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero-subtitle {
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+    color: #9FC3EB;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #F0EFF5;
+}
+
+/* Primary Button */
+.primary-btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background-color: #104F82;
+    color: #FFFFFF;
+    border: 2px solid #5890C2;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.primary-btn:hover {
+    background-color: #9FC3EB;
+    color: #0B1F38;
+    border-color: #9FC3EB;
+    transform: translateY(-3px);
+}
+
+/* Introduction Section */
+.intro {
+    max-width: 850px;
+    margin: 70px auto;
+    padding: 30px 25px;
+    text-align: center;
+    background-color: #FFFFFF;
+    border: 2px solid #9FC3EB;
+    border-radius: 12px;
+}
+
+.intro h2 {
+    font-size: 32px;
+    color: #0B1F38;
+    margin-bottom: 15px;
+}
+
+.intro p {
+    color: #526579;
+    font-size: 17px;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 22px;
+    background-color: #0B1F38;
+    color: #FFFFFF;
+    border-top: 3px solid #5890C2;
+}
+
+/* Explore Page */
+.explore-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 5%;
+}
+
+.explore-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.explore-heading h1 {
+    color: #0B1F38;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.explore-heading p {
+    color: #526579;
+    font-size: 17px;
+}
+
+/* Search Section */
+.search-section {
+    max-width: 550px;
+    margin: 0 auto 35px;
+}
+
+.search-section input {
+    width: 100%;
+    padding: 14px 18px;
+    border: 2px solid #5890C2;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    background-color: #FFFFFF;
+    color: #0B1F38;
+}
+
+.search-section input:focus {
+    border-color: #104F82;
+    box-shadow: 0 0 0 3px rgba(88, 144, 194, 0.2);
+}
+
+/* Country Grid */
+.country-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.country-card {
+    background-color: #FFFFFF;
+    border: 2px solid #9FC3EB;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(11, 31, 56, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.country-card:hover {
+    border-color: #5890C2;
+    transform: translateY(-6px);
+    box-shadow: 0 8px 22px rgba(16, 79, 130, 0.2);
+}
+
+/* Tourist Attraction Images */
+.country-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Photo Credit */
+.photo-credit {
+    padding: 0 20px 15px;
+    font-size: 12px;
+    color: #526579;
+    overflow-wrap: anywhere;
+}
+
+.photo-credit a {
+    color: #104F82;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.photo-credit a:hover {
+    color: #5890C2;
+    text-decoration: underline;
+}
+
+/* Country Information */
+.country-info {
+    padding: 20px;
+}
+
+.country-info h2 {
+    color: #0B1F38;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.country-info p {
+    color: #526579;
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+/* Loading and Error Messages */
+#loadingMessage,
+.error-message {
+    text-align: center;
+    color: #104F82;
+    margin-bottom: 20px;
+}
+
+/* Favourite Button */
+.favorite-button {
+    display: block;
+    width: calc(100% - 40px);
+    margin: 0 20px 20px;
+    padding: 10px;
+    border: 2px solid #5890C2;
+    border-radius: 8px;
+    background-color: #104F82;
+    color: #FFFFFF;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.favorite-button:hover {
+    background-color: #9FC3EB;
+    color: #0B1F38;
+    border-color: #9FC3EB;
+    transform: translateY(-2px);
+}
+
+/* Favourites Page */
+#countryContainer {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 25px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+#countryContainer .country-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+#countryContainer .country-card h2,
+#countryContainer .country-card p {
+    text-align: center;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+/* Contact Page */
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto 60px;
+    padding: 30px;
+    background-color: #FFFFFF;
+    border: 2px solid #9FC3EB;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(11, 31, 56, 0.08);
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #0B1F38;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 2px solid #9FC3EB;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    background-color: #FFFFFF;
+    color: #0B1F38;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #104F82;
+    box-shadow: 0 0 0 3px rgba(88, 144, 194, 0.2);
+}
+
+.contact-form button {
+    width: 100%;
+    margin: 0;
+}
+
+#successMessage {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: 600;
+    color: #104F82;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    .country-grid,
+    #countryContainer {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 420px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .intro {
+        margin: 45px auto;
+    }
+
+    .intro h2 {
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 600px) {
+    .country-grid,
+    #countryContainer {
+        grid-template-columns: 1fr;
+    }
+
+    .explore-heading h1 {
+        font-size: 28px;
+    }
+
+    .country-image {
+        height: 210px;
+    }
+}
+
+@media (max-width: 400px) {
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+}
+
+.search-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.search-section input,
+.search-section select {
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    height: 45px;
+}
+
+.search-section input {
+    width: 300px;
+}
+
+.search-section select {
+    width: 180px;
+}
