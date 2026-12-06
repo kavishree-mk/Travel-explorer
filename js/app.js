@@ -113,10 +113,11 @@ async function getAttractionImage(attraction, countryName) {
 function displayCountries(countryList) {
     countryContainer.innerHTML = "";
 
-    if (countryList.length === 0) {
-        countryContainer.textContent = "No countries found.";
-        return;
-    }
+   if (countryList.length === 0) {
+    countryContainer.innerHTML =
+        "<p class='empty-message'>No countries found. Try another search or region.</p>";
+    return;
+}
 
     const favourites = getFavourites();
 
