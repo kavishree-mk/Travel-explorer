@@ -40,11 +40,46 @@ Travel Explorer provides a simple platform where users can discover countries, s
 - Favourites
 - Contact
 
+## Folder Structure
+
+```text
+Travel-explorer/
+├── index.html
+├── README.md
+├── TESTING.md
+├── To do .md
+├── css/
+│   └── style.css
+├── js/
+│   ├── app.js
+│   ├── api.js
+│   ├── favourites.js
+│   └── contact.js
+└── pages/
+    ├── explore.html
+    ├── favourites.html
+    └── contact.html
+```
+
+
 ## How to Run
 
 1. Download or clone this repository.
 2. Open the project folder in VS Code.
 3. Open index.html using Live Server.
+
+
+## Testing
+
+- Tested home page and navigation links.
+- Tested country data loading and images.
+- Tested country search and region filter.
+- Tested adding and removing favourite countries.
+- Tested LocalStorage after refreshing the page.
+- Tested contact form validation.
+- Tested responsive design on mobile and desktop.
+
+Detailed test cases are available in [TESTING.md](TESTING.md).
 
 ## Screenshots
 
@@ -63,6 +98,15 @@ Travel Explorer provides a simple platform where users can discover countries, s
 ### Contact Page
 ![Contact Desktop](screenshort/desktop%20contact.png)
 ![Contact Mobile](screenshort/mobile%20contact.png)
+
+
+## Future Improvements
+
+- Add more countries and travel destinations.
+- Provide detailed information about tourist attractions.
+- Add trip planning features.
+- Add user login and personal accounts.
+- Connect the contact form to a backend service.
 
 ## Author
 
